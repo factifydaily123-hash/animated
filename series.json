@@ -55,12 +55,13 @@
   ]
  },
  "theme": "your own phone number texts you at 3 AM with rules you must obey",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You woke up at 3:03 AM to a text message from your own phone number warning you never to look under the bed.",
-  "Part 2: You looked under your bed and found your old discarded phone recording your sleeping face."
+  "Part 2: You looked under your bed and found your old discarded phone recording your sleeping face.",
+  "Part 3: You locked your bedroom door, but your phone claimed the lock was already picked from the inside."
  ],
- "choice": "Lock the door",
+ "choice": "Turn off lights",
  "started": "2026-12-03",
- "clock_add": 1220
+ "clock_add": 1815
 }
