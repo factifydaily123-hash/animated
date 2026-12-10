@@ -41,11 +41,12 @@
   ]
  },
  "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You wake up alone to a text claiming you are waving from your nonexistent attic window."
+  "Part 1: You wake up alone to a text claiming you are waving from your nonexistent attic window.",
+  "Part 2: You asked the unknown texter who they were and received a photo of a pale figure on your roof."
  ],
- "choice": "Stare at the ceiling",
+ "choice": "Stand under the hatch",
  "started": "2026-12-08",
- "clock_add": 591
+ "clock_add": 1192
 }
