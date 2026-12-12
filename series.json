@@ -1,53 +1,51 @@
 {
  "bible": {
-  "title": "The Waving Man Upstairs",
-  "premise": "You receive frantic text messages from your neighbor complaining that you are waving at them from your attic window. The problem is that your single-story house does not have an attic.",
-  "hud_label": "UNKNOWN NUMBER",
-  "clock_start": "3:24 AM",
-  "threat": "A mimic entity living in the impossible space between ceiling and roof that feeds on your curiosity.",
-  "ending": "You finally look up at the ceiling hatch and see your own pale hand waving back down at you.",
+  "title": "The Attic Stranger",
+  "premise": "You receive frantic text messages from your downstairs neighbor claiming you are standing in your non-existent attic window. As the rules grow more specific, you realize the entity texting you is using your own phone to trap you.",
+  "hud_label": "UNKNOWN SENDER",
+  "clock_start": "3:14 AM",
+  "threat": "A mimic entity that lives in the negative space of the house and needs your physical body to anchor itself to reality.",
+  "ending": "You reply to your own number, but the response comes from the phone in your hand while another version of you rings from the hallway.",
   "parts": [
    {
-    "beat": "Your phone lights up with a text telling you to stop waving from the attic window, but you are lying completely alone in your bed.",
-    "cliff": "Footsteps begin to pace loudly across your ceiling directly above your head.",
-    "option_a": "Stare at the ceiling",
-    "option_b": "Reply to the text",
-    "canon": "A"
-   },
-   {
-    "beat": "You text back asking who this is, and a photo pops up showing a pale figure staring down from your roof at the neighbor's house.",
-    "cliff": "The trapdoor to your ceiling slowly begins to unlatch and swing downward.",
-    "option_a": "Run out the front door",
-    "option_b": "Stand under the hatch",
+    "beat": "Your phone buzzes with a text from downstairs telling you to stop pacing in the attic, but your house is a single-story ranch with no upper level.",
+    "cliff": "A heavy thud echoes directly above your ceiling.",
+    "option_a": "Check the hallway",
+    "option_b": "Reply to the number",
     "canon": "B"
    },
    {
-    "beat": "You stand frozen as long, gray fingers push the wooden hatch wide open in the dark.",
-    "cliff": "The entity drops down into your room.",
-    "option_a": "Accept your new reflection",
-    "option_b": "Close your eyes forever",
+    "beat": "You text back asking who it is, and the sender replies with your exact clothing description and a strict rule not to look up at the ceiling vent.",
+    "cliff": "A pale hand reaches down through the open air vent above your bed.",
+    "option_a": "Grab the hand",
+    "option_b": "Hide under blankets",
+    "canon": "B"
+   },
+   {
+    "beat": "You pull the covers over your head as the floorboards above creak in a frantic circle, and your phone screen lights up with a final warning that you are already upstairs.",
+    "cliff": "The front door unlocks itself from the inside.",
+    "option_a": "Run outside",
+    "option_b": "Stay in bed",
     "canon": "A"
    }
   ],
-  "hero_detail": "bare right foot hanging off the edge of the mattress",
+  "hero_detail": "faded gray sleep shorts and a small birthmark on your right wrist",
   "tags": [
-   "attic",
+   "horror",
+   "suspense",
    "texting",
-   "neighbor",
+   "attic",
    "mimic",
-   "ceiling",
-   "night",
-   "suspense"
+   "thriller",
+   "nightmare"
   ]
  },
  "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 4,
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up alone to a text claiming you are waving from your nonexistent attic window.",
-  "Part 2: You asked the unknown texter who they were and received a photo of a pale figure on your roof.",
-  "Part 3: You stood frozen underneath your impossible ceiling hatch as long gray fingers pushed the wooden panel wide open."
+  "Part 1: You woke up at 3:14 AM to a text about attic pacing in your single-story ranch."
  ],
- "choice": "Accept your new reflection",
- "started": "2026-12-08",
- "clock_add": 1752
+ "choice": "Reply to the number",
+ "started": "2026-12-12",
+ "clock_add": 579
 }
