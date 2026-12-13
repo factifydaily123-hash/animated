@@ -41,11 +41,12 @@
   ]
  },
  "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You woke up at 3:14 AM to a text about attic pacing in your single-story ranch."
+  "Part 1: You woke up at 3:14 AM to a text about attic pacing in your single-story ranch.",
+  "Part 2: You replied to the unknown sender, learning they can see your exact clothing and warning you not to look up."
  ],
- "choice": "Reply to the number",
+ "choice": "Hide under blankets",
  "started": "2026-12-12",
- "clock_add": 579
+ "clock_add": 1164
 }
