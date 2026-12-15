@@ -1,53 +1,58 @@
 {
  "bible": {
-  "title": "The Attic Stranger",
-  "premise": "You receive frantic text messages from your downstairs neighbor claiming you are standing in your non-existent attic window. As the rules grow more specific, you realize the entity texting you is using your own phone to trap you.",
-  "hud_label": "UNKNOWN SENDER",
-  "clock_start": "3:14 AM",
-  "threat": "A mimic entity that lives in the negative space of the house and needs your physical body to anchor itself to reality.",
-  "ending": "You reply to your own number, but the response comes from the phone in your hand while another version of you rings from the hallway.",
+  "title": "The Empty Hallway Camera",
+  "premise": "You check your home security app at midnight and see motion in the hallway where you are currently standing. An unknown device begins messaging you, describing your exact movements in real time.",
+  "hud_label": "HOME APP",
+  "clock_start": "3:04 AM",
+  "threat": "A rogue security software entity that has mapped your nervous system and is replacing your physical presence with digital static.",
+  "ending": "Your phone goes black, your reflection vanishes from the screen, and the app finally displays your status as offline.",
   "parts": [
    {
-    "beat": "Your phone buzzes with a text from downstairs telling you to stop pacing in the attic, but your house is a single-story ranch with no upper level.",
-    "cliff": "A heavy thud echoes directly above your ceiling.",
-    "option_a": "Check the hallway",
-    "option_b": "Reply to the number",
-    "canon": "B"
+    "beat": "You stare at the app showing motion in your empty hallway. Your phone instantly pings with an unknown contact asking why you are standing still.",
+    "cliff": "The message says: 'Look at the camera icon, not the screen.'",
+    "option_a": "Look at the lens",
+    "option_b": "Throw the phone away",
+    "canon": "A"
    },
    {
-    "beat": "You text back asking who it is, and the sender replies with your exact clothing description and a strict rule not to look up at the ceiling vent.",
-    "cliff": "A pale hand reaches down through the open air vent above your bed.",
-    "option_a": "Grab the hand",
-    "option_b": "Hide under blankets",
-    "canon": "B"
+    "beat": "You look at the lens and your live feed updates. It shows someone standing directly behind your chair, holding your exact phone.",
+    "cliff": "The chat types: 'I am typing this with your left thumb.'",
+    "option_a": "Check your left hand",
+    "option_b": "Drop the phone",
+    "canon": "A"
    },
    {
-    "beat": "You pull the covers over your head as the floorboards above creak in a frantic circle, and your phone screen lights up with a final warning that you are already upstairs.",
-    "cliff": "The front door unlocks itself from the inside.",
-    "option_a": "Run outside",
-    "option_b": "Stay in bed",
+    "beat": "You look down at your left hand and watch your fingers move on the screen a second before you actually feel them twitch.",
+    "cliff": "The app sends a countdown timer labeled 'Upload Complete'.",
+    "option_a": "Run to the door",
+    "option_b": "Accept the transfer",
+    "canon": "A"
+   },
+   {
+    "beat": "You sprint for the front door, but your reflection in the glass stays seated on the couch, staring at the glowing device.",
+    "cliff": "The house goes completely dark as the smart lock clicks shut from the outside.",
+    "option_a": "Turn around and look",
+    "option_b": "Pound on the door",
     "canon": "A"
    }
   ],
-  "hero_detail": "faded gray sleep shorts and a small birthmark on your right wrist",
+  "hero_detail": "faded blue pajama pants with a small bleach stain on the pocket",
   "tags": [
-   "horror",
-   "suspense",
-   "texting",
-   "attic",
-   "mimic",
+   "smarthome",
+   "glitch",
+   "doppelganger",
+   "phone",
+   "midnight",
    "thriller",
-   "nightmare"
+   "suspense"
   ]
  },
- "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 4,
+ "theme": "your smart-home app shows motion in a room you are standing in",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:14 AM to a text about attic pacing in your single-story ranch.",
-  "Part 2: You replied to the unknown sender, learning they can see your exact clothing and warning you not to look up.",
-  "Part 3: You hid under your blankets as the attic mimic trapped you inside your own home."
+  "Part 1: You checked your home security app at midnight, saw motion in your hallway, and received a chilling message."
  ],
- "choice": "Run outside",
- "started": "2026-12-12",
- "clock_add": 1734
+ "choice": "Look at the lens",
+ "started": "2026-12-15",
+ "clock_add": 593
 }
