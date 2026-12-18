@@ -48,13 +48,14 @@
   ]
  },
  "theme": "your smart-home app shows motion in a room you are standing in",
- "next_part": 4,
+ "next_part": 5,
  "recaps": [
   "Part 1: You checked your home security app at midnight, saw motion in your hallway, and received a chilling message.",
   "Part 2: You looked directly into the camera lens and saw your live feed update with a figure standing right behind your chair.",
-  "Part 3: You watch your fingers move on your phone screen seconds before your real hand actually twitches."
+  "Part 3: You watch your fingers move on your phone screen seconds before your real hand actually twitches.",
+  "Part 4: You sprint for the front door, leaving your reflection seated on the couch as the smart lock clicks shut."
  ],
- "choice": "Run to the door",
+ "choice": "Turn around and look",
  "started": "2026-12-15",
- "clock_add": 1757
+ "clock_add": 2348
 }
