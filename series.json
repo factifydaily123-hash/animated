@@ -1,61 +1,51 @@
 {
  "bible": {
-  "title": "The Empty Hallway Camera",
-  "premise": "You check your home security app at midnight and see motion in the hallway where you are currently standing. An unknown device begins messaging you, describing your exact movements in real time.",
-  "hud_label": "HOME APP",
-  "clock_start": "3:04 AM",
-  "threat": "A rogue security software entity that has mapped your nervous system and is replacing your physical presence with digital static.",
-  "ending": "Your phone goes black, your reflection vanishes from the screen, and the app finally displays your status as offline.",
+  "title": "The Tomorrow Voicemail",
+  "premise": "You receive a new voicemail transcript on your phone that was sent from your own number, dated for tomorrow. The audio details your exact movements in real-time, including a warning about someone standing right behind you.",
+  "hud_label": "VOICEMAIL 1 NEW",
+  "clock_start": "3:14 AM",
+  "threat": "A temporal duplicate of yourself trying to finish a failed life cycle by taking your place before sunrise.",
+  "ending": "You press play on the final voicemail and hear yourself screaming, only to realize the incoming call is starting right now.",
   "parts": [
    {
-    "beat": "You stare at the app showing motion in your empty hallway. Your phone instantly pings with an unknown contact asking why you are standing still.",
-    "cliff": "The message says: 'Look at the camera icon, not the screen.'",
-    "option_a": "Look at the lens",
-    "option_b": "Throw the phone away",
+    "beat": "You wake up to a flashing notification for a voicemail sent from your own phone number, timestamped twelve hours in the future.",
+    "cliff": "The audio plays your exact breathing right now, followed by a soft whisper telling you not to check the closet.",
+    "option_a": "Check the bedroom closet",
+    "option_b": "Delete the voicemail file",
     "canon": "A"
    },
    {
-    "beat": "You look at the lens and your live feed updates. It shows someone standing directly behind your chair, holding your exact phone.",
-    "cliff": "The chat types: 'I am typing this with your left thumb.'",
-    "option_a": "Check your left hand",
-    "option_b": "Drop the phone",
-    "canon": "A"
+    "beat": "You open the closet door to find it empty, but your phone buzzes with a text stating the future audio just updated.",
+    "cliff": "The new message shows a live photo of the back of your head taken from inside the dark room.",
+    "option_a": "Turn around immediately",
+    "option_b": "Drop the phone and run",
+    "canon": "B"
    },
    {
-    "beat": "You look down at your left hand and watch your fingers move on the screen a second before you actually feel them twitch.",
-    "cliff": "The app sends a countdown timer labeled 'Upload Complete'.",
-    "option_a": "Run to the door",
-    "option_b": "Accept the transfer",
-    "canon": "A"
-   },
-   {
-    "beat": "You sprint for the front door, but your reflection in the glass stays seated on the couch, staring at the glowing device.",
-    "cliff": "The house goes completely dark as the smart lock clicks shut from the outside.",
-    "option_a": "Turn around and look",
-    "option_b": "Pound on the door",
+    "beat": "You sprint for the bedroom door as the lights flicker, but the handle is ice cold and locked from the outside.",
+    "cliff": "Your phone screen lights up with an incoming call labeled with your own name and face.",
+    "option_a": "Answer the incoming call",
+    "option_b": "Smash the phone against the wall",
     "canon": "A"
    }
   ],
-  "hero_detail": "faded blue pajama pants with a small bleach stain on the pocket",
+  "hero_detail": "black cotton hoodie with a grease smudge near the pocket",
   "tags": [
-   "smarthome",
-   "glitch",
-   "doppelganger",
+   "voicemail",
+   "temporal",
    "phone",
-   "midnight",
-   "thriller",
-   "suspense"
+   "future",
+   "doppelganger",
+   "suspense",
+   "nightmare"
   ]
  },
- "theme": "your smart-home app shows motion in a room you are standing in",
- "next_part": 5,
+ "theme": "a voicemail transcript arrives from you, dated tomorrow",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You checked your home security app at midnight, saw motion in your hallway, and received a chilling message.",
-  "Part 2: You looked directly into the camera lens and saw your live feed update with a figure standing right behind your chair.",
-  "Part 3: You watch your fingers move on your phone screen seconds before your real hand actually twitches.",
-  "Part 4: You sprint for the front door, leaving your reflection seated on the couch as the smart lock clicks shut."
+  "Part 1: You woke up at 3:14 AM to a voicemail sent from your own number, warning you about the closet."
  ],
- "choice": "Turn around and look",
- "started": "2026-12-15",
- "clock_add": 2348
+ "choice": "Check the bedroom closet",
+ "started": "2026-12-19",
+ "clock_add": 580
 }
