@@ -1,53 +1,58 @@
 {
  "bible": {
-  "title": "The Tomorrow Voicemail",
-  "premise": "You receive a new voicemail transcript on your phone that was sent from your own number, dated for tomorrow. The audio details your exact movements in real-time, including a warning about someone standing right behind you.",
-  "hud_label": "VOICEMAIL 1 NEW",
-  "clock_start": "3:14 AM",
-  "threat": "A temporal duplicate of yourself trying to finish a failed life cycle by taking your place before sunrise.",
-  "ending": "You press play on the final voicemail and hear yourself screaming, only to realize the incoming call is starting right now.",
+  "title": "Delivered While You Slept",
+  "premise": "You order late night food, but the delivery app insists your meal was handed to you inside your locked hallway. As you read the frantic messages from the courier, you realize someone is already standing at the foot of your bed.",
+  "hud_label": "QUICKBITE APP",
+  "clock_start": "2:47 AM",
+  "threat": "A home invader who mimics delivery personnel to gain cognitive permission to enter your personal space.",
+  "ending": "You escape out the window, only to watch the delivery app notification update to say your new destination is the sidewalk right behind you.",
   "parts": [
    {
-    "beat": "You wake up to a flashing notification for a voicemail sent from your own phone number, timestamped twelve hours in the future.",
-    "cliff": "The audio plays your exact breathing right now, followed by a soft whisper telling you not to check the closet.",
-    "option_a": "Check the bedroom closet",
-    "option_b": "Delete the voicemail file",
+    "beat": "You wake up to your phone buzzing with a delivery notification claiming your late night order was successfully delivered inside your home.",
+    "cliff": "The chat message asks why you are hiding under the heavy blankets.",
+    "option_a": "Check the living room camera",
+    "option_b": "Reply that you are alone",
     "canon": "A"
    },
    {
-    "beat": "You open the closet door to find it empty, but your phone buzzes with a text stating the future audio just updated.",
-    "cliff": "The new message shows a live photo of the back of your head taken from inside the dark room.",
-    "option_a": "Turn around immediately",
-    "option_b": "Drop the phone and run",
+    "beat": "The camera feed shows a tall silhouette wearing a bright red delivery jacket standing right in your dark kitchen.",
+    "cliff": "The courier types a new rule: do not blink for thirty seconds.",
+    "option_a": "Stare at the glowing screen",
+    "option_b": "Close your eyes tightly",
     "canon": "B"
    },
    {
-    "beat": "You sprint for the bedroom door as the lights flicker, but the handle is ice cold and locked from the outside.",
-    "cliff": "Your phone screen lights up with an incoming call labeled with your own name and face.",
-    "option_a": "Answer the incoming call",
-    "option_b": "Smash the phone against the wall",
+    "beat": "You close your eyes and hear slow, heavy footsteps padding across your bedroom floorboards toward your mattress.",
+    "cliff": "The phone vibrates on your chest with a tip request.",
+    "option_a": "Reach for the phone",
+    "option_b": "Roll off the opposite side",
+    "canon": "B"
+   },
+   {
+    "beat": "You hit the floor silently and crawl toward the window while the shadow stabs the empty mattress with a kitchen knife.",
+    "cliff": "Your phone buzzes one last time as you push the window open into the night air.",
+    "option_a": "Run down the dark street",
+    "option_b": "Hide behind the recycling bins",
     "canon": "A"
    }
   ],
-  "hero_detail": "black cotton hoodie with a grease smudge near the pocket",
+  "hero_detail": "blue striped pajama bottoms",
   "tags": [
-   "voicemail",
-   "temporal",
-   "phone",
-   "future",
-   "doppelganger",
+   "delivery",
+   "horror",
    "suspense",
-   "nightmare"
+   "phone",
+   "rules",
+   "intruder",
+   "night"
   ]
  },
- "theme": "a voicemail transcript arrives from you, dated tomorrow",
- "next_part": 4,
+ "theme": "a delivery app notification says your order was left INSIDE your house",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:14 AM to a voicemail sent from your own number, warning you about the closet.",
-  "Part 2: You opened the bedroom closet to find it empty, but your phone received a horrifying updated text message.",
-  "Part 3: You tried to run from the bedroom, but the door was locked and your own phone began calling you."
+  "Part 1: You wake up to your phone buzzing with a bizarre delivery notification claiming your late night order was handed to you inside your house."
  ],
- "choice": "Answer the incoming call",
- "started": "2026-12-19",
- "clock_add": 1725
+ "choice": "Check the living room camera",
+ "started": "2026-12-22",
+ "clock_add": 610
 }
