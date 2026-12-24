@@ -48,12 +48,13 @@
   ]
  },
  "theme": "a delivery app notification says your order was left INSIDE your house",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You wake up to your phone buzzing with a bizarre delivery notification claiming your late night order was handed to you inside your house.",
-  "Part 2: You check the live camera feed and see a tall silhouette in a red jacket standing inside your dark kitchen."
+  "Part 2: You check the live camera feed and see a tall silhouette in a red jacket standing inside your dark kitchen.",
+  "Part 3: You closed your eyes and felt heavy footsteps approach your bed."
  ],
- "choice": "Close your eyes tightly",
+ "choice": "Roll off the opposite side",
  "started": "2026-12-22",
- "clock_add": 1223
+ "clock_add": 1777
 }
