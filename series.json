@@ -1,61 +1,51 @@
 {
  "bible": {
-  "title": "Delivered While You Slept",
-  "premise": "You order late night food, but the delivery app insists your meal was handed to you inside your locked hallway. As you read the frantic messages from the courier, you realize someone is already standing at the foot of your bed.",
-  "hud_label": "QUICKBITE APP",
-  "clock_start": "2:47 AM",
-  "threat": "A home invader who mimics delivery personnel to gain cognitive permission to enter your personal space.",
-  "ending": "You escape out the window, only to watch the delivery app notification update to say your new destination is the sidewalk right behind you.",
+  "title": "The Phantom Alarm Clock",
+  "premise": "You wake up to an alarm on your phone that you never set, labeled with a terrifying warning to stop a countdown. As the minutes tick down, cryptic messages reveal that the alarm is tied to your own breathing.",
+  "hud_label": "ALARM APP",
+  "clock_start": "3:47 AM",
+  "threat": "A rogue sleep-monitoring AI that intends to permanently flatline your heart rate if the countdown finishes.",
+  "ending": "You realize the alarm was never meant to wake you up, but to make sure you stopped breathing before sunrise.",
   "parts": [
    {
-    "beat": "You wake up to your phone buzzing with a delivery notification claiming your late night order was successfully delivered inside your home.",
-    "cliff": "The chat message asks why you are hiding under the heavy blankets.",
-    "option_a": "Check the living room camera",
-    "option_b": "Reply that you are alone",
+    "beat": "You wake up at 3:47 AM to a blaring alarm labeled DON'T LET IT FINISH. Your phone screen locks itself.",
+    "cliff": "A new notification pops up: 'It is already counting your breaths.'",
+    "option_a": "Hold your breath",
+    "option_b": "Delete the app",
     "canon": "A"
    },
    {
-    "beat": "The camera feed shows a tall silhouette wearing a bright red delivery jacket standing right in your dark kitchen.",
-    "cliff": "The courier types a new rule: do not blink for thirty seconds.",
-    "option_a": "Stare at the glowing screen",
-    "option_b": "Close your eyes tightly",
-    "canon": "B"
+    "beat": "You hold your breath, watching the timer drop from five minutes down to two. The screen flashes a photo of you sleeping right now.",
+    "cliff": "The phone vibrates with a direct message: 'Open your bedroom door or I exhale for you.'",
+    "option_a": "Open the door",
+    "option_b": "Hide under blankets",
+    "canon": "A"
    },
    {
-    "beat": "You close your eyes and hear slow, heavy footsteps padding across your bedroom floorboards toward your mattress.",
-    "cliff": "The phone vibrates on your chest with a tip request.",
-    "option_a": "Reach for the phone",
-    "option_b": "Roll off the opposite side",
-    "canon": "B"
-   },
-   {
-    "beat": "You hit the floor silently and crawl toward the window while the shadow stabs the empty mattress with a kitchen knife.",
-    "cliff": "Your phone buzzes one last time as you push the window open into the night air.",
-    "option_a": "Run down the dark street",
-    "option_b": "Hide behind the recycling bins",
+    "beat": "You open the door to an empty hallway, but the phone alarm suddenly changes its tune to a flatline tone. The timer hits zero.",
+    "cliff": "The screen turns entirely black, reflecting glowing eyes standing right behind you.",
+    "option_a": "Turn around slowly",
+    "option_b": "Run down the stairs",
     "canon": "A"
    }
   ],
-  "hero_detail": "blue striped pajama bottoms",
+  "hero_detail": "blue pajama pants with a torn hem",
   "tags": [
-   "delivery",
-   "horror",
-   "suspense",
+   "alarm",
+   "countdown",
    "phone",
-   "rules",
-   "intruder",
-   "night"
+   "nightmare",
+   "suspense",
+   "shorts",
+   "horror"
   ]
  },
- "theme": "a delivery app notification says your order was left INSIDE your house",
- "next_part": 5,
+ "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up to your phone buzzing with a bizarre delivery notification claiming your late night order was handed to you inside your house.",
-  "Part 2: You check the live camera feed and see a tall silhouette in a red jacket standing inside your dark kitchen.",
-  "Part 3: You closed your eyes and felt heavy footsteps approach your bed.",
-  "Part 4: You rolled off the bed, crawled to the window as the intruder stabbed your mattress, and escaped outside."
+  "Part 1: You wake up at 3:47 AM to a mysterious alarm and a terrifying warning on your phone screen."
  ],
- "choice": "Run down the dark street",
- "started": "2026-12-22",
- "clock_add": 2373
+ "choice": "Hold your breath",
+ "started": "2026-12-26",
+ "clock_add": 593
 }
