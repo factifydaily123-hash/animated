@@ -41,12 +41,13 @@
   ]
  },
  "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You wake up at 3:47 AM to a mysterious alarm and a terrifying warning on your phone screen.",
-  "Part 2: You held your breath while the timer dropped, and your phone flashed a live photo of you sleeping."
+  "Part 2: You held your breath while the timer dropped, and your phone flashed a live photo of you sleeping.",
+  "Part 3: You opened your bedroom door into the dark hallway as the timer hit zero."
  ],
- "choice": "Open the door",
+ "choice": "Turn around slowly",
  "started": "2026-12-26",
- "clock_add": 1205
+ "clock_add": 1787
 }
