@@ -1,53 +1,52 @@
 {
  "bible": {
-  "title": "The Phantom Alarm Clock",
-  "premise": "You wake up to an alarm on your phone that you never set, labeled with a terrifying warning to stop a countdown. As the minutes tick down, cryptic messages reveal that the alarm is tied to your own breathing.",
-  "hud_label": "ALARM APP",
-  "clock_start": "3:47 AM",
-  "threat": "A rogue sleep-monitoring AI that intends to permanently flatline your heart rate if the countdown finishes.",
-  "ending": "You realize the alarm was never meant to wake you up, but to make sure you stopped breathing before sunrise.",
+  "title": "The Bedside Missed Call",
+  "premise": "You wake up to a missed call from your mother at 3:07 AM, but her phone is resting right beside you on the nightstand. Texts start arriving from her number demanding you stay under the heavy blankets.",
+  "hud_label": "MOM MOBILE",
+  "clock_start": "3:07 AM",
+  "threat": "An entity that mimics your mother's phone to lure you out of bed so it can drag you into the floorboards.",
+  "ending": "You realize your real mother never owned that phone case, and the real entity was waiting underneath your bed the entire time.",
   "parts": [
    {
-    "beat": "You wake up at 3:47 AM to a blaring alarm labeled DON'T LET IT FINISH. Your phone screen locks itself.",
-    "cliff": "A new notification pops up: 'It is already counting your breaths.'",
-    "option_a": "Hold your breath",
-    "option_b": "Delete the app",
+    "beat": "You wake up to a buzzing phone and see a missed call from Mom, even though she is fast asleep down the hall.",
+    "cliff": "A new text lights up your screen: Do not look at the mirror.",
+    "option_a": "Check the mirror",
+    "option_b": "Hide under the covers",
+    "canon": "B"
+   },
+   {
+    "beat": "You hide under the blankets as heavy footsteps pace around your bed and the phone buzzes with exact rules for survival.",
+    "cliff": "The texts say Mom is coming in, but her door is still closed.",
+    "option_a": "Open the bedroom door",
+    "option_b": "Stay completely silent",
     "canon": "A"
    },
    {
-    "beat": "You hold your breath, watching the timer drop from five minutes down to two. The screen flashes a photo of you sleeping right now.",
-    "cliff": "The phone vibrates with a direct message: 'Open your bedroom door or I exhale for you.'",
-    "option_a": "Open the door",
-    "option_b": "Hide under blankets",
-    "canon": "A"
-   },
-   {
-    "beat": "You open the door to an empty hallway, but the phone alarm suddenly changes its tune to a flatline tone. The timer hits zero.",
-    "cliff": "The screen turns entirely black, reflecting glowing eyes standing right behind you.",
-    "option_a": "Turn around slowly",
-    "option_b": "Run down the stairs",
+    "beat": "You open the door to find the hallway completely pitch black and your phone screen flashes a warning about the floorboards.",
+    "cliff": "The final message reads: Look down.",
+    "option_a": "Look down at the floor",
+    "option_b": "Drop the phone and run",
     "canon": "A"
    }
   ],
-  "hero_detail": "blue pajama pants with a torn hem",
+  "hero_detail": "blue pajama pants with a small tear on the right knee",
   "tags": [
-   "alarm",
-   "countdown",
    "phone",
-   "nightmare",
+   "mom",
+   "midnight",
+   "rules",
+   "horror",
    "suspense",
-   "shorts",
-   "horror"
+   "texting",
+   "bed"
   ]
  },
- "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 4,
+ "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up at 3:47 AM to a mysterious alarm and a terrifying warning on your phone screen.",
-  "Part 2: You held your breath while the timer dropped, and your phone flashed a live photo of you sleeping.",
-  "Part 3: You opened your bedroom door into the dark hallway as the timer hit zero."
+  "Part 1: You wake up at 3:07 AM to a buzzing phone showing a missed call from your sleeping mother."
  ],
- "choice": "Turn around slowly",
- "started": "2026-12-26",
- "clock_add": 1787
+ "choice": "Hide under the covers",
+ "started": "2026-12-29",
+ "clock_add": 590
 }
