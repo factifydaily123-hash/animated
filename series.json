@@ -42,11 +42,12 @@
   ]
  },
  "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You wake up at 3:07 AM to a buzzing phone showing a missed call from your sleeping mother."
+  "Part 1: You wake up at 3:07 AM to a buzzing phone showing a missed call from your sleeping mother.",
+  "Part 2: You hid under the blankets as heavy footsteps paced around your bed while your phone delivered chilling survival rules."
  ],
- "choice": "Hide under the covers",
+ "choice": "Open the bedroom door",
  "started": "2026-12-29",
- "clock_add": 590
+ "clock_add": 1150
 }
