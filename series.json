@@ -1,54 +1,65 @@
 {
  "bible": {
-  "title": "The Bedside Missed Call",
-  "premise": "You wake up to a missed call from your mother at 3:07 AM, but her phone is resting right beside you on the nightstand. Texts start arriving from her number demanding you stay under the heavy blankets.",
-  "hud_label": "MOM MOBILE",
-  "clock_start": "3:07 AM",
-  "threat": "An entity that mimics your mother's phone to lure you out of bed so it can drag you into the floorboards.",
-  "ending": "You realize your real mother never owned that phone case, and the real entity was waiting underneath your bed the entire time.",
+  "title": "The Third Floor Pickup",
+  "premise": "A ride-share app claims your vehicle has arrived outside your bedroom window on the third floor. Following its instructions becomes the only way to avoid opening the door to something worse.",
+  "hud_label": "RIDE APP",
+  "clock_start": "3:24 AM",
+  "threat": "An entity mimicking the ride-share service that needs an invited passenger to breach the apartment.",
+  "ending": "You stepped into the window seat, realizing too late that the destination was already paid for in full.",
   "parts": [
    {
-    "beat": "You wake up to a buzzing phone and see a missed call from Mom, even though she is fast asleep down the hall.",
-    "cliff": "A new text lights up your screen: Do not look at the mirror.",
-    "option_a": "Check the mirror",
-    "option_b": "Hide under the covers",
+    "beat": "Your phone pings with a ride-share notification stating your driver has arrived at your exact GPS coordinates on the third floor.",
+    "cliff": "A pair of headlights shines horizontally straight into your dark bedroom window.",
+    "option_a": "Open the window",
+    "option_b": "Check the app map",
     "canon": "B"
    },
    {
-    "beat": "You hide under the blankets as heavy footsteps pace around your bed and the phone buzzes with exact rules for survival.",
-    "cliff": "The texts say Mom is coming in, but her door is still closed.",
-    "option_a": "Open the bedroom door",
-    "option_b": "Stay completely silent",
+    "beat": "The app chat insists your driver sees you through the glass and asks why you are hiding under the blanket.",
+    "cliff": "A heavy knock echoes directly against the outside of your bedroom window pane.",
+    "option_a": "Turn on the flashlight",
+    "option_b": "Ignore the knocking",
     "canon": "A"
    },
    {
-    "beat": "You open the door to find the hallway completely pitch black and your phone screen flashes a warning about the floorboards.",
-    "cliff": "The final message reads: Look down.",
-    "option_a": "Look down at the floor",
-    "option_b": "Drop the phone and run",
-    "canon": "A"
+    "beat": "The flashlight beam reveals a faceless silhouette pressed flat against the glass, holding out a digital receipt with your name on it.",
+    "cliff": "The app countdown timer drops to zero and your front door latch begins to click.",
+    "option_a": "Run to the front door",
+    "option_b": "Unlock the window latch",
+    "canon": "B"
+   },
+   {
+    "beat": "You slide the window open a fraction, and a freezing hand reaches inward, demanding your physical rating and your immediate presence in the backseat.",
+    "cliff": "The app tells you that cancelling now will incur a permanent life fee.",
+    "option_a": "Cancel the ride now",
+    "option_b": "Step out the window",
+    "canon": "B"
+   },
+   {
+    "beat": "You step forward into the cold night air, letting the darkness buckle around you as the vehicle drives away into nothingness.",
+    "cliff": "The ride is completed and you receive five stars.",
+    "option_a": "Rate the driver one star",
+    "option_b": "Accept the final fare",
+    "canon": "B"
    }
   ],
-  "hero_detail": "blue pajama pants with a small tear on the right knee",
+  "hero_detail": "blue pajama pants with faded white stars",
   "tags": [
-   "phone",
-   "mom",
-   "midnight",
-   "rules",
-   "horror",
+   "rideshare",
+   "paranoid",
+   "window",
+   "night",
+   "app",
    "suspense",
-   "texting",
-   "bed"
+   "isolation"
   ]
  },
- "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
- "next_part": 4,
+ "theme": "a ride-share app says your driver has arrived - to your bedroom window",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up at 3:07 AM to a buzzing phone showing a missed call from your sleeping mother.",
-  "Part 2: You hid under the blankets as heavy footsteps paced around your bed while your phone delivered chilling survival rules.",
-  "Part 3: You opened your bedroom door into the darkness and faced the final warning from the terrifying text messages."
+  "Part 1: You received a ride-share notification stating your driver arrived at your third floor bedroom window."
  ],
- "choice": "Look down at the floor",
- "started": "2026-12-29",
- "clock_add": 1735
+ "choice": "Check the app map",
+ "started": "2027-01-01",
+ "clock_add": 600
 }
